@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Async Weather Tracker</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="title">Async Weather Tracker</div>
+
+    <div class="weather-cards">
+        <div class="card left">
+            <div class="section-title">Search City</div>
+            <form id="form">
+                <input type="text" id="cityInput" placeholder="Enter city"/><br><br>
+                <button type="submit" onclick="searchWeather()">Search</button>
+                <button onclick="clearHistory()">Clear History</button>
+            </form>
+            <div class="section-title" style="margin-top:20px;">Search History</div>
+            <div class="history" id="history"></div>
+        </div>
+        <div class="card right">
+            <div class="section-title"><h3>Weather Info</h3></div>
+            <div id="weatherInfo"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="section-title">Console - Event Loop</div>
+        <div class="console" id="console"></div>
+    </div>
+
+    <script defer src="./script.js"></script>
+</div>
+</body>
+</html>
